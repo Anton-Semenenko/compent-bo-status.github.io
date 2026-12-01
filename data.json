@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-11-26",
+  "lastUpdated": "2026-12-01",
 
   "statusConfig": {
     "Done": "done",
@@ -20,7 +20,7 @@
   "upcomingDeliveries": [
     {
       "scope": "Portal",
-      "delivery": "TBD"
+      "delivery": "W 49"
     },
     {
       "scope": "Hub",
@@ -30,24 +30,23 @@
 
   "portal": [
     {
-      "name": "File upload flow redesign",
-      "priority": "High",
-      "status": "In progress",
-      "stageEta": "W 48",
-      "prodEta": "W 48"
-    },
-    {
       "name": "Redesign Agenda/Minutes editing",
       "priority": "High",
-      "status": "Ready for QA",
+      "status": "QA in progress",
       "stageEta": "W 49",
-      "prodEta": "TBD"
+      "prodEta": "W 50"
     },
     {
       "name": "PDF changes",
       "priority": "High",
-      "status": "In progress",
+      "status": "QA in progress",
       "stageEta": "W 49",
+      "prodEta": "W 50"
+    },
+    {
+      "name": "Anomaly detection process",
+      "status": "Ready for QA",
+      "stageEta": "W 50",
       "prodEta": "TBD"
     },
     {
