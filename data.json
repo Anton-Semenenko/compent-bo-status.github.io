@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-01",
+  "lastUpdated": "2026-12-03",
 
   "statusConfig": {
     "Done": "done",
@@ -20,7 +20,7 @@
   "upcomingDeliveries": [
     {
       "scope": "Portal",
-      "delivery": "W 49"
+      "delivery": "W 50"
     },
     {
       "scope": "Hub",
