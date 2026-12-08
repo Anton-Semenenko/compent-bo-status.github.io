@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-03",
+  "lastUpdated": "2026-12-08",
 
   "statusConfig": {
     "Done": "done",
@@ -44,6 +44,13 @@
       "prodEta": "W 50"
     },
     {
+      "name": "Remove first time login popup",
+      "priority": "High",
+      "status": "In progress",
+      "stageEta": "W 50",
+      "prodEta": "W 50"
+    },
+    {
       "name": "Anomaly detection process",
       "status": "Ready for QA",
       "stageEta": "W 50",
@@ -81,7 +88,14 @@
     }
   ],
 
-  "hub": [],
+  "hub": [
+    {
+      "name": "Raise Hand",
+      "status": "To Do",
+      "stageEta": "TBD",
+      "prodEta": "TBD"
+    }
+  ],
 
   "questionsAndStoppers": [
     {
