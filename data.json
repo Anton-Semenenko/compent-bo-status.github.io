@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-08",
+  "lastUpdated": "2026-12-10",
 
   "statusConfig": {
     "Done": "done",
@@ -14,13 +14,14 @@
     "Ready for live": "awaiting-feedback",
     "Awaiting feedback": "awaiting-feedback",
     "Stopped": "stopped",
-    "To Do": "todo"
+    "To Do": "todo",
+    "On Hold": "on-hold"
   },
 
   "upcomingDeliveries": [
     {
       "scope": "Portal",
-      "delivery": "W 50"
+      "delivery": "W 51"
     },
     {
       "scope": "Hub",
@@ -30,35 +31,21 @@
 
   "portal": [
     {
-      "name": "Redesign Agenda/Minutes editing",
-      "priority": "High",
-      "status": "QA in progress",
-      "stageEta": "W 49",
-      "prodEta": "W 50"
-    },
-    {
-      "name": "PDF changes",
-      "priority": "High",
-      "status": "QA in progress",
-      "stageEta": "W 49",
-      "prodEta": "W 50"
-    },
-    {
-      "name": "Remove first time login popup",
+      "name": "Transcription. Word instead of pdf",
       "priority": "High",
       "status": "In progress",
-      "stageEta": "W 50",
-      "prodEta": "W 50"
+      "stageEta": "W 51",
+      "prodEta": "W 51"
     },
     {
       "name": "Anomaly detection process",
-      "status": "Ready for QA",
+      "status": "In progress",
       "stageEta": "W 50",
-      "prodEta": "TBD"
+      "prodEta": "W 51"
     },
     {
       "name": "Control to manage invoices in Umbraco",
-      "status": "Ready for QA",
+      "status": "On Hold",
       "stageEta": "TBD",
       "prodEta": "TBD"
     },
@@ -91,8 +78,8 @@
   "hub": [
     {
       "name": "Raise Hand",
-      "status": "To Do",
-      "stageEta": "TBD",
+      "status": "Ready for QA",
+      "stageEta": "W 51",
       "prodEta": "TBD"
     }
   ],
@@ -122,6 +109,11 @@
       "item": "Autopayments",
       "type": "Blocker",
       "status": "To enable Invoices control we need to decide on Autopayments"
+    },
+    {
+      "item": "DK ai model research",
+      "type": "Question",
+      "status": "we should discuss Vadym's findings"
     }
   ]
 }
